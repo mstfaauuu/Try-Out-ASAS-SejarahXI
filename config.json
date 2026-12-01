@@ -1,0 +1,103 @@
+{
+  "siteTitle": "ASAS SEJARAH",
+  "edition": "EDISI 01",
+  "subject": "SEJARAH",
+  "courseLabel": "SEJARAH INDONESIA · KELAS XI",
+  "topLabel": "RUANG LATIHAN AKADEMIK",
+  "locationLabel": "INDONESIA",
+  "headlineLine1": "Membaca jejak kolonial.",
+  "headlineLine2": "Memahami lahirnya bangsa.",
+  "heroDescription": "Latihan ASAS Bab 1, 2, dan 3. Pilih paket UH atau tantang diri melalui Try Out ASAS 40 soal.",
+  "heroEyebrow": "MATERI PEMBELAJARAN · KELAS XI",
+  "archiveTitle": "ARSIP SEJARAH",
+  "archiveDate": "2026 / 12",
+  "archiveSymbol": "03",
+  "archiveMonth": "DEC",
+  "archiveCaption": "KOLONIALISME\\nPERLAWANAN\\nNASIONALISME",
+  "archiveFooterLeft": "CATATAN PEMBELAJARAN",
+  "archiveFooterRight": "INDONESIA",
+  "figureCaption": "FIG. 01 — LEARNING ARCHIVE",
+  "packageCountLabel": "PAKET LATIHAN",
+  "questionCountLabel": "TOTAL SOAL",
+  "indicatorCountLabel": "INDIKATOR",
+  "packages": [
+    {
+      "id": "A",
+      "name": "Paket A"
+    },
+    {
+      "id": "B",
+      "name": "Paket B"
+    },
+    {
+      "id": "C",
+      "name": "Paket C"
+    },
+    {
+      "id": "TO",
+      "name": "TRY OUT ASAS",
+      "special": true,
+      "description": "40 soal gabungan Bab 1–3 · format pilihan ganda"
+    }
+  ],
+  "questionsPerPackage": 25,
+  "options": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "questionImagePrefix": "gambar",
+  "imageFolder": "assets/soal",
+  "answerFolder": "kunci-jawaban",
+  "answerKeyFile": "kunci.json",
+  "answerMode": "single",
+  "checkpointEvery": 0,
+  "footerLeft": "ASAS SEJARAH · EDISI 01",
+  "footerMiddle": "BAB 1–3 · KELAS XI",
+  "footerRight": "LATIHAN MANDIRI",
+  "questionInstruction": "Pilih satu opsi jawaban yang paling tepat.",
+  "checkpointTitle": "Berhenti sejenak.\\nPeriksa pemahamanmu.",
+  "checkpointDescription": "Kamu telah menyelesaikan beberapa soal. Periksa kembali pola jawaban dan lanjutkan dengan fokus.",
+  "brandShort": "AS",
+  "brandTop": "ASAS SEJARAH",
+  "brandBottom": "EDISI 01 · BAB 1–3",
+  "sectionEyebrow": "PILIH RUANG LATIHAN",
+  "packageSectionTitle": "Pilih paket latihan",
+  "packageSectionDescription": "Tiga paket UH dan satu paket spesial Try Out ASAS untuk menguji seluruh kisi-kisi Bab 1–3.",
+  "guideEyebrow": "PANDUAN PENGERJAAN",
+  "guideTitle": "Tiga bab.\\nSatu perjalanan sejarah.",
+  "guideItems": [
+    "Tiga paket UH berisi 25 soal dan paket spesial Try Out ASAS berisi 40 soal pilihan ganda.",
+    "Pilih satu jawaban A–E pada setiap soal. Jawaban dikunci setelah diperiksa.",
+    "Progres tersimpan di perangkat. Hasil dapat ditinjau setelah paket selesai."
+  ],
+  "progressEyebrow": "REKAM JEJAK",
+  "progressTitle": "Progres latihan",
+  "resultEyebrow": "HASIL PENGERJAAN",
+  "resultMessageStrong": "Pemahamanmu sudah kuat. Pertahankan ketelitian dan lanjutkan latihan.",
+  "questionKicker": "BACA SOAL DENGAN CERMAT",
+  "questionStatusUnanswered": "BELUM DIJAWAB",
+  "questionStatusAnswered": "JAWABAN TERSIMPAN",
+  "packageCardDescription": "25 soal · pilihan ganda",
+  "archiveTopLeft": "ARSIP PEMBELAJARAN",
+  "archiveTopRight": "1928 / 01",
+  "archiveFootLeft": "CATATAN SEJARAH",
+  "archiveFootRight": "INDONESIA",
+  "floatingStampLabel": "EDISI",
+  "heroIndex": "FIG. 01 — SEJARAH INDONESIA",
+  "statLabelPackages": "PAKET LATIHAN",
+  "statLabelQuestions": "BUTIR SOAL",
+  "statLabelThird": "PILIHAN",
+  "statLabelIndicators": "SOAL TERBANYAK",
+  "checkpointEyebrow": "EVALUASI BERKALA",
+  "examMetaLabel": "LATIHAN",
+  "quizTypeLabel": "PILIHAN GANDA",
+  "questionImageAlt": "Soal pilihan ganda teks",
+  "guideItemLabels": [
+    "01",
+    "02",
+    "03"
+  ]
+}

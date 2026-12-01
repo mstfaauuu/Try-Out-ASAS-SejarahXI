@@ -1,0 +1,4514 @@
+{
+  "title": "ASAS Sejarah Bab 1–3",
+  "packages": [
+    {
+      "id": "A",
+      "name": "Paket A",
+      "questions": [
+        {
+          "id": "a-q1",
+          "number": 1,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Jatuhnya Konstantinopel 1453 mendorong bangsa Eropa mencari jalur perdagangan baru karena ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Eropa tidak lagi membutuhkan rempah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "seluruh pelabuhan Asia ditutup",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Portugal melarang perdagangan laut",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Romawi menguasai Nusantara",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "jalur perdagangan ke Timur semakin sulit dikuasai melalui rute lama",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            }
+          ]
+        },
+        {
+          "id": "a-q2",
+          "number": 2,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Tujuan Gold dalam semangat 3G adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "memperluas kejayaan politik",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "membangun sekolah di Asia",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "menghapus perdagangan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "mencari kekayaan dan komoditas bernilai",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "menyebarkan agama",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q3",
+          "number": 3,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Glory dalam penjelajahan samudra merujuk pada ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "penghapusan pajak",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "perdagangan tanpa monopoli",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "kejayaan dan kekuasaan negara",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "keuntungan pribadi saja",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "penyebaran ilmu kesehatan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q4",
+          "number": 4,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Gospel merupakan tujuan penjelajahan yang berkaitan dengan ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "pembentukan serikat dagang",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "penyebaran agama Kristen",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "pencarian emas",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "penguasaan wilayah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "pencarian jalur laut",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q5",
+          "number": 5,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Tokoh Portugis yang mencapai India melalui jalur laut mengitari Afrika adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Vasco da Gama",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "Christopher Columbus",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Ferdinand Magellan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Cornelis de Houtman",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Francis Drake",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q6",
+          "number": 6,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Ekspedisi Belanda yang tiba di Banten pada 1596 dipimpin oleh ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Alfonso de Albuquerque",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "Bartholomeus Diaz",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "James Cook",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Thomas Stamford Raffles",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Cornelis de Houtman",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            }
+          ]
+        },
+        {
+          "id": "a-q7",
+          "number": 7,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Sikap masyarakat Banten pada kedatangan pertama Cornelis de Houtman berubah menjadi penolakan karena ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Banten tidak mengenal rempah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "Portugis memerintahkan Banten",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Banten telah dikuasai Inggris",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "perilaku rombongan Belanda menimbulkan konflik dan dianggap tidak sopan",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "Belanda datang tanpa kapal",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q8",
+          "number": 8,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Perjanjian Saragosa (1529) mengatur persaingan Portugis dan Spanyol dengan ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "membentuk VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "menghapus kolonialisme",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "menetapkan pembagian wilayah pengaruh di kawasan timur berdasarkan garis kesepakatan",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "mengakhiri seluruh perdagangan rempah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "menyerahkan Jawa kepada Inggris",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q9",
+          "number": 9,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Sebelum dominasi bangsa Barat, saudagar Nusantara berperan sebagai ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "pasukan Portugis",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "penghubung perdagangan antarpulau dan jaringan internasional",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "pegawai tetap VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "penguasa seluruh Eropa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "penghambat pelabuhan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q10",
+          "number": 10,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Inggris mengambil alih kekuasaan di Jawa pada 1811 setelah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "pasukan Inggris menyerang dan mengalahkan kekuatan Belanda-Prancis",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "VOC kembali berdiri",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Raffles menyerahkan Jawa kepada Portugis",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Perang Diponegoro berakhir",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Sultan Agung meminta bantuan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q11",
+          "number": 11,
+          "topic": "Bab 2 · Perlawanan Daerah",
+          "type": "pg",
+          "stem": "Dampak kolonial di bidang ekonomi yang terlihat dalam materi adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "hilangnya seluruh perdagangan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "petani selalu memperoleh keuntungan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "tidak ada perubahan kota",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "semua industri dikuasai rakyat",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "berkembangnya komoditas ekspor dan ekonomi uang, tetapi juga eksploitasi",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            }
+          ]
+        },
+        {
+          "id": "a-q12",
+          "number": 12,
+          "topic": "Bab 2 · Perlawanan Daerah",
+          "type": "pg",
+          "stem": "Sultan Agung menyerang VOC di Batavia karena ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mataram ingin menyerahkan Jawa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "VOC meminta Sultan menjadi gubernur",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Batavia merupakan ibu kota Mataram",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "VOC memonopoli perdagangan, menghalangi kapal Mataram, dan mengancam kedaulatan",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "VOC membantu Mataram menguasai Malaka",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q13",
+          "number": 13,
+          "topic": "Bab 2 · Perlawanan Daerah",
+          "type": "pg",
+          "stem": "Serangan pertama Mataram ke Batavia pada 1628 dipimpin oleh ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Kapitan Pattimura",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "Sultan Hasanuddin",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Tumenggung Baureksa",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "Dipati Ukur",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Pangeran Antasari",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q14",
+          "number": 14,
+          "topic": "Bab 2 · Perlawanan Daerah",
+          "type": "pg",
+          "stem": "Kegagalan serangan kedua Mataram pada 1629 terutama dipengaruhi ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Portugis menguasai Batavia",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "VOC menghancurkan lumbung persediaan beras dan mengetahui persiapan Mataram",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "Mataram tidak memiliki pasukan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Sultan Agung membatalkan perang",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Banten membantu VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q15",
+          "number": 15,
+          "topic": "Bab 2 · Perlawanan Daerah",
+          "type": "pg",
+          "stem": "Strategi divide et impera VOC di Banten tampak ketika VOC ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "memanfaatkan konflik Sultan Ageng Tirtayasa dengan Sultan Haji untuk melemahkan Banten",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "menyatukan semua faksi Banten",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "menghapus perselisihan suksesi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "membantu Banten mengusir VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "menghentikan perdagangan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q16",
+          "number": 16,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Salah satu bentuk campur tangan Belanda dalam suksesi Banjar adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "menyerahkan suksesi sepenuhnya pada rakyat",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "menolak terlibat dalam politik keraton",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "membubarkan kerajaan tanpa konflik",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "mengangkat Sultan Agung",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "mempengaruhi penentuan penguasa dan mendukung calon yang menguntungkan kepentingan kolonial",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            }
+          ]
+        },
+        {
+          "id": "a-q17",
+          "number": 17,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Kelemahan umum perlawanan sebelum abad ke-19 adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "menggunakan diplomasi internasional seragam",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "didukung teknologi setara Belanda",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "berpusat pada pers nasional",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "bersifat lokal, bergantung pada tokoh, dan belum terkoordinasi luas",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "memiliki organisasi nasional kuat",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q18",
+          "number": 18,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Perang Padri dan Perang Diponegoro menunjukkan bahwa Belanda sering menggunakan ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "penghapusan pajak",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "persatuan nasional modern",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "benteng, strategi militer, perundingan, dan pemanfaatan konflik untuk memperluas kontrol",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "hanya diplomasi tanpa kekuatan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "dukungan tanpa syarat pada semua pihak lokal",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q19",
+          "number": 19,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Faktor eksternal kebangkitan nasional Indonesia adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "keruntuhan Mataram",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "kemenangan Jepang atas Rusia dan gerakan nasional Asia lainnya",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "tanam paksa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Jalan Raya Pos",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Perjanjian Bongaya",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q20",
+          "number": 20,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Gerakan Gandhi yang menekankan anti-kekerasan dikenal sebagai ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Ahimsa",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "Oktroi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Cultuurstelsel",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Benteng Stelsel",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Landrent",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q21",
+          "number": 21,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Hartal dalam perjuangan India berarti ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "menggunakan produk lokal",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "perlawanan bersenjata",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "penyebaran agama",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "pembentukan benteng",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "aksi mogok atau penghentian kegiatan sebagai bentuk protes",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            }
+          ]
+        },
+        {
+          "id": "a-q22",
+          "number": 22,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Tokoh pencetus ajaran San Min Chu I adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Jose Rizal",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "Mustafa Kemal",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Rabindranath Tagore",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Sun Yat-sen",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "Mahatma Gandhi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q23",
+          "number": 23,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Perbedaan perjuangan sebelum dan sesudah 1908 adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "dari kota ke desa saja",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "dari pemimpin terpelajar ke raja",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "dari perlawanan lokal-fisik menjadi organisasi modern dan berorientasi nasional",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "dari organisasi nasional ke perang lokal",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "tidak ada perubahan metode",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q24",
+          "number": 24,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Budi Utomo pada awal berdiri lebih menekankan ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "pers anti kolonial",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "pendidikan dan kemajuan sosial-budaya terutama kalangan Jawa dan Madura",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "perdagangan internasional seluruh rakyat",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "perlawanan bersenjata",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "kegiatan militer",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "a-q25",
+          "number": 25,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Sarekat Islam berkembang luas karena ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "berangkat dari kepentingan pedagang Muslim dan berkembang menjadi wadah sosial-politik yang menarik massa",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "hanya menerima bangsawan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "menolak semua anggota",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "dibentuk pemerintah Belanda",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "bergerak khusus di pendidikan dokter",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Paket B",
+      "questions": [
+        {
+          "id": "b-q1",
+          "number": 1,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Hak Oktroi VOC memungkinkan VOC ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "menghapus tentara",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "memilih raja di Eropa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "memiliki hak monopoli, membuat perjanjian, dan menjalankan kewenangan tertentu seperti pemerintahan",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "membebaskan semua pedagang dari pajak",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "menjadi organisasi pendidikan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q2",
+          "number": 2,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Pelayaran Hongi digunakan VOC terutama untuk ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "menjaga pelabuhan Inggris",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "mengawasi monopoli rempah dan menindak perdagangan yang dianggap melanggar aturan VOC",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "mengangkut jamaah haji",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "membangun sekolah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "mengembangkan pertanian padi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q3",
+          "number": 3,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Ekstirpasi adalah kebijakan VOC berupa ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "penebangan atau pemusnahan tanaman rempah agar produksi dan harga dapat dikendalikan",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "pemberian tanah gratis",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "penghapusan monopoli",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "pembangunan benteng",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "pengangkatan bupati",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q4",
+          "number": 4,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Konflik Daendels dengan Sultan Hamengku Buwono II berkaitan dengan ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "pembentukan Sarekat Islam",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "penolakan tanam paksa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "perang Rusia-Jepang",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "perjanjian Saragosa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "upaya Daendels memperkuat kontrol kolonial dan mengurangi kemandirian keraton",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            }
+          ]
+        },
+        {
+          "id": "b-q5",
+          "number": 5,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Keruntuhan VOC pada akhir abad ke-18 antara lain disebabkan oleh ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "hilangnya semua rempah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "kemenangan Mataram atas Batavia",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "pembubaran Inggris",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "korupsi, utang besar, biaya perang, dan lemahnya pengelolaan",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "terlalu banyak sekolah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q6",
+          "number": 6,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Daendels dikirim ke Hindia Belanda terutama untuk ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "memimpin Perang Padri",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "menyebarkan politik etis",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "mempertahankan Jawa dari serangan Inggris dan memperkuat pemerintahan",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "mendirikan Budi Utomo",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "menghapus semua pajak",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q7",
+          "number": 7,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Jalan Raya Pos yang dibangun pada masa Daendels berfungsi terutama untuk ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "menggantikan pelabuhan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "mempercepat mobilitas pasukan dan komunikasi serta mendukung kepentingan administrasi",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "membatasi hubungan antarwilayah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "menghubungkan Jawa dengan Australia",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "menghapus kerja wajib",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q8",
+          "number": 8,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Reformasi birokrasi Daendels bertujuan antara lain ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "memperkuat kontrol pemerintah kolonial dan mengubah kedudukan penguasa lokal",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "mengembalikan semua kekuasaan kepada bupati",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "membentuk parlemen pribumi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "membebaskan wilayah dari kolonialisme",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "mengakhiri sistem pajak",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q9",
+          "number": 9,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Salah satu kebijakan ekonomi Daendels untuk meningkatkan pemasukan adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "pembentukan SI Putih",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "Sumpah Pemuda",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "penerapan politik etis",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "penghapusan semua pajak",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "penjualan atau penyewaan tanah dan penguatan pungutan",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            }
+          ]
+        },
+        {
+          "id": "b-q10",
+          "number": 10,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Landrent System pada masa Raffles didasarkan pada gagasan bahwa ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "VOC memiliki hak oktroi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "semua tanah milik raja lokal",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "tanah diberikan permanen kepada Inggris",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "tanah dianggap milik pemerintah dan petani membayar sewa tanah",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "petani bebas dari kewajiban",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q11",
+          "number": 11,
+          "topic": "Bab 2 · Perlawanan Daerah",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. VOC berambisi menguasai Makassar karena ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Makassar menutup semua perdagangan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "VOC tidak tertarik rempah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Makassar merupakan pelabuhan transit strategis dalam perdagangan rempah dan jalur timur",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "Makassar tidak memiliki pelabuhan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Gowa-Tallo sudah menjadi koloni VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q12",
+          "number": 12,
+          "topic": "Bab 2 · Perlawanan Daerah",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Perjanjian Bongaya (1667) merugikan Gowa-Tallo karena ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "menyatukan kerajaan di bawah Sultan Hasanuddin",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "membatasi perdagangan dan kekuasaan Makassar serta memperkuat VOC",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "memberi Gowa monopoli rempah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "mengusir VOC dari Sulawesi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "menghapus semua benteng",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q13",
+          "number": 13,
+          "topic": "Bab 2 · Perlawanan Daerah",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Perlawanan Pattimura pada 1817 dipicu antara lain oleh ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "kebijakan kolonial yang menekan rakyat, termasuk monopoli dan kewajiban terkait hasil bumi",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "Sumpah Pemuda",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "pembagian keresidenan Raffles",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "serangan Mataram ke Batavia",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Politik Etis",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q14",
+          "number": 14,
+          "topic": "Bab 2 · Perlawanan Daerah",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Dalam Perang Padri, Kaum Adat dan Kaum Padri bersatu melawan Belanda ketika ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Belanda sepenuhnya mendukung Padri",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "konflik internal sudah hilang tanpa sebab",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "VOC menguasai Banten",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Pattimura memimpin mereka",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "intervensi Belanda menjadi ancaman bersama bagi kedaulatan dan wilayah Minangkabau",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            }
+          ]
+        },
+        {
+          "id": "b-q15",
+          "number": 15,
+          "topic": "Bab 2 · Perlawanan Daerah",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Perjanjian Masang dalam konteks Perang Padri merupakan ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "akhir Perang Diponegoro",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "perjanjian pembagian Maluku",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "perjanjian kemerdekaan Indonesia",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "kesepakatan/gencatan senjata sementara antara pihak Padri dan Belanda",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "perjanjian VOC dengan Sultan Agung",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q16",
+          "number": 16,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Tiga Serangkai Indische Partij adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Sultan Agung, Baureksa, dan Coen",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "Yamin, Tabrani, dan Soegondo",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Douwes Dekker, Tjipto Mangunkusumo, dan Ki Hajar Dewantara",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "Soekarno, Hatta, dan Sjahrir",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Gandhi, Nehru, dan Bose",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q17",
+          "number": 17,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. SI Putih dan SI Merah muncul dalam dinamika Sarekat Islam akibat ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "pengaruh Portugis",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "perbedaan ideologi dan pengaruh politik, termasuk perkembangan sosialisme/komunisme",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "perselisihan tentang jalur laut",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "perbedaan bahasa daerah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "perebutan pelabuhan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q18",
+          "number": 18,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Muhammadiyah dan NU dapat dibandingkan secara tepat bahwa ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Muhammadiyah menekankan pembaruan pendidikan dan sosial; NU menjaga tradisi keagamaan serta pesantren",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "keduanya organisasi dagang VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "NU didirikan sebagai tentara",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Muhammadiyah organisasi kolonial",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "keduanya menolak pendidikan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q19",
+          "number": 19,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Gerakan pemuda 1915–1925 cenderung ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "langsung menyatakan kemerdekaan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "menolak kongres",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "berpusat pada VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "tidak memiliki kegiatan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "berbasis organisasi kedaerahan, sedangkan 1926–1928 semakin menuju persatuan nasional",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            }
+          ]
+        },
+        {
+          "id": "b-q20",
+          "number": 20,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Tiga isi pokok Sumpah Pemuda adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "satu partai, satu pemimpin, satu tentara",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "satu pulau, satu suku, satu budaya",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "satu sekolah, satu kota, satu bahasa daerah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "satu tanah air, satu bangsa, dan satu bahasa: Indonesia",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "satu kerajaan, satu agama, satu raja",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q21",
+          "number": 21,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Pembicara Kongres Pemuda I yang membahas kemungkinan perkembangan bahasa dan sastra Indonesia adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Bahder Djohan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "Paul Pinontoan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Muhammad Yamin",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "Soegondo Djojopoespito",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "M. Tabrani",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q22",
+          "number": 22,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Sumpah Pemuda penting bagi integrasi bangsa karena ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "membubarkan organisasi pemuda",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "memperkuat identitas dan komitmen bersama melampaui perbedaan daerah",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "menghapus semua bahasa daerah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "membentuk pemerintahan kolonial",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "mengakhiri penjajahan pada 1928",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q23",
+          "number": 23,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Pers pada masa pergerakan nasional berperan ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "menyebarkan gagasan, membangun kesadaran, dan mengkritik kebijakan kolonial",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "hanya mengiklankan produk impor",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "menghambat komunikasi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "menggantikan seluruh organisasi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "mendukung monopoli VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "b-q24",
+          "number": 24,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Surat kabar De Express dikenal dalam konteks pergerakan karena ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "diterbitkan VOC untuk rempah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "hanya memuat berita olahraga",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "merupakan surat kabar Jepang 1942",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "berisi aturan tanam paksa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "menjadi media yang menyuarakan kritik dan gagasan nasionalis/radikal",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            }
+          ]
+        },
+        {
+          "id": "b-q25",
+          "number": 25,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Perhatikan konteks berikut. Wabah yang menjadi masalah kesehatan di Hindia Belanda awal abad ke-20 termasuk ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "malaria tidak pernah ada",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "wabah hanya terjadi di Eropa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "tidak ada penyakit menular",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "pes dan penyakit menular lain yang mendorong upaya kesehatan kolonial",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "flu musiman saja",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Paket C",
+      "questions": [
+        {
+          "id": "c-q1",
+          "number": 1,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, landrent sulit diterapkan secara efektif karena ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Raffles tidak pernah berada di Jawa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "Jawa tidak memiliki tanah pertanian",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Inggris tidak memiliki pegawai",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "semua petani menolak menanam padi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "data tanah dan sistem kepemilikan belum jelas serta hubungan tradisional masyarakat rumit",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            }
+          ]
+        },
+        {
+          "id": "c-q2",
+          "number": 2,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, pembagian Jawa menjadi keresidenan oleh Raffles bertujuan ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "membentuk negara merdeka",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "menghapus seluruh birokrasi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "mengembalikan VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "membatasi penelitian ilmiah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "mempermudah administrasi dan pengawasan wilayah",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            }
+          ]
+        },
+        {
+          "id": "c-q3",
+          "number": 3,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, sumbangan Raffles bagi ilmu pengetahuan Indonesia antara lain ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "mendirikan VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "menulis History of Java dan mendukung kajian alam serta budaya",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "membangun Jalan Raya Pos",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "menetapkan Sumpah Pemuda",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "memimpin Perang Padri",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "c-q4",
+          "number": 4,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, tanam Paksa (Cultuurstelsel) diterapkan Van den Bosch mulai 1830 dengan tujuan utama ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "membangun industri pribumi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "membagikan tanah kepada rakyat",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "meningkatkan pemasukan kolonial melalui tanaman ekspor",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "memberi kebebasan ekonomi petani",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "menghapus komoditas ekspor",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "c-q5",
+          "number": 5,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, dalam aturan Tanam Paksa, bagian tanah yang ditanami tanaman ekspor ditetapkan sekitar ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "3/4",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "2/3",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "1/2",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "1/5 atau 20 persen",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "seluruh tanah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "c-q6",
+          "number": 6,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, penyimpangan Tanam Paksa yang dapat memicu penderitaan dan kelaparan adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "beban tanaman dan kerja melebihi ketentuan serta lahan pangan berkurang",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "hasil panen seluruhnya dibeli dengan harga tinggi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "petani mendapat pilihan tanaman bebas",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "pajak dihapus",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "semua risiko ditanggung pemerintah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "c-q7",
+          "number": 7,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, politik Pintu Terbuka sejak 1870 ditandai oleh ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "kesempatan investasi swasta asing dalam perkebunan dan usaha kolonial makin luas",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "kemerdekaan ekonomi penuh",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "kembalinya monopoli VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "penghapusan perkebunan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "pengusiran semua investor asing",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "c-q8",
+          "number": 8,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, agrarische Wet 1870 berhubungan dengan ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "pembentukan organisasi pemuda",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "pengaturan pelayaran Hongi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "pembagian wilayah Portugis-Spanyol",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "aturan agraria yang membuka peluang penyewaan tanah bagi perusahaan dan investasi",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "penghapusan hak sewa tanah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "c-q9",
+          "number": 9,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, gagasan Politik Etis dikaitkan dengan C.Th. van Deventer melalui tulisan ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Max Havelaar",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "History of Java",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Eereschuld atau Hutang Budi",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "De Express",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "San Min Chu I",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "c-q10",
+          "number": 10,
+          "topic": "Bab 1 · Kedatangan & Kebijakan Kolonial",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, trias van Deventer meliputi ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "pers, pemuda, dan kongres",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "edukasi, irigasi, dan emigrasi",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "monopoli, ekstirpasi, dan hongi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "militer, pajak, dan benteng",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "gold, glory, gospel",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "c-q11",
+          "number": 11,
+          "topic": "Bab 2 · Perlawanan Daerah",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, benteng Stelsel diterapkan Belanda dalam Perang Diponegoro untuk ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "membebaskan tawanan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "mengirim pasukan ke Maluku",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "menghentikan semua pertempuran",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "memperluas wilayah laskar Diponegoro",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "membangun jaringan benteng dan mempersempit gerak pasukan Diponegoro",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            }
+          ]
+        },
+        {
+          "id": "c-q12",
+          "number": 12,
+          "topic": "Bab 2 · Perlawanan Daerah",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, pemicu khusus Perang Diponegoro adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "penandatanganan Bongaya",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "pembentukan Budi Utomo",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "serangan Portugis ke Malaka",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "pembangunan pelabuhan Makassar",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "pemasangan patok jalan yang melewati tanah/area makam leluhur Diponegoro",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            }
+          ]
+        },
+        {
+          "id": "c-q13",
+          "number": 13,
+          "topic": "Bab 2 · Perlawanan Daerah",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, hak Tawan Karang di Bali adalah hak kerajaan untuk ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "mengatur pajak semua pulau",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "mengambil kapal dan muatan yang terdampar di wilayah pantainya menurut adat setempat",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "menghapus hukum adat",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "menunjuk gubernur kolonial",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "menguasai perdagangan Batavia",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "c-q14",
+          "number": 14,
+          "topic": "Bab 2 · Perlawanan Daerah",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, belanda berusaha menghapus Hak Tawan Karang karena ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Bali meminta penghapusan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "VOC telah bubar",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "hak tersebut dianggap menghambat kepentingan pelayaran dan perdagangan kolonial serta kedaulatan Belanda",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "Belanda ingin memperkuat adat Bali",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "hak itu memberi Belanda monopoli",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "c-q15",
+          "number": 15,
+          "topic": "Bab 2 · Perlawanan Daerah",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, pangeran Antasari dikenal dalam Perang Banjar karena ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "menandatangani Sumpah Pemuda",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "memimpin serangan Mataram ke Batavia",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "menjadi pendiri Budi Utomo",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "memimpin perlawanan terhadap campur tangan dan dominasi Belanda di Banjar",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "menjadi gubernur Raffles",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "c-q16",
+          "number": 16,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, peristiwa yang menandai berakhirnya pemerintahan kolonial Belanda dan dimulainya pendudukan Jepang adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Kapitulasi Kalijati, 8 Maret 1942",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "Sumpah Pemuda, 1928",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Bongaya, 1667",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Saragosa, 1529",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Perjanjian Masang",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "c-q17",
+          "number": 17,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, organisasi modern muncul karena antara lain ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "pendidikan, pers, komunikasi, dan kesadaran nasional berkembang",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "VOC semakin kuat",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "semua wilayah sudah merdeka",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "tidak ada perubahan sosial",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "perlawanan hanya dipimpin raja",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "c-q18",
+          "number": 18,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, dampak jangka panjang Sumpah Pemuda adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "menghapus organisasi nasional",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "mengakhiri kolonialisme langsung",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "menyatukan semua kerajaan dalam satu monarki",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "menguatkan bahasa Indonesia, identitas nasional, dan solidaritas lintas daerah",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "menghilangkan keberagaman budaya",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "c-q19",
+          "number": 19,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, perkembangan organisasi pergerakan menunjukkan dinamika berupa ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "tidak adanya konflik gagasan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "kesamaan mutlak seluruh organisasi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "ragam tujuan dan ideologi, perubahan strategi, serta perluasan basis dukungan",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "semua organisasi dibentuk pemerintah kolonial",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "organisasi selalu bersifat lokal",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "c-q20",
+          "number": 20,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, great Depression pada 1930-an berdampak pada koloni karena ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "menghentikan perdagangan dunia",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "penurunan permintaan dan harga komoditas dapat memperburuk ekonomi, pekerjaan, dan ketegangan sosial",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "meningkatkan semua pendapatan petani",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "menghapus krisis",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "membuat kolonialisme stabil tanpa masalah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "c-q21",
+          "number": 21,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, kapitulasi Kalijati 8 Maret 1942 bermakna ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Sumpah Pemuda diikrarkan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "Jepang menyerah kepada Belanda",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "VOC kembali berkuasa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Indonesia langsung merdeka",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Belanda menyerah kepada Jepang, membuka babak pendudukan Jepang di Indonesia",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            }
+          ]
+        },
+        {
+          "id": "c-q22",
+          "number": 22,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, peran pers pada masa pergerakan nasional paling tepat ditunjukkan oleh ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "membatasi diskusi politik",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "menutup organisasi pemuda",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "menggantikan pendidikan formal",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "menyebarkan monopoli dagang",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "menyebarkan informasi dan ide persatuan serta mengkritik kolonialisme",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            }
+          ]
+        },
+        {
+          "id": "c-q23",
+          "number": 23,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, contoh tiga dampak integratif Sumpah Pemuda adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "menghapus budaya lokal, melarang bahasa daerah, dan menutup sekolah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "memperkuat identitas nasional, bahasa persatuan, dan kerja sama antorganisasi",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "mengurangi komunikasi dan persatuan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "memperkuat monopoli, pajak, dan kerja paksa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "membentuk kerajaan, tentara, dan pemerintahan kolonial",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "c-q24",
+          "number": 24,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, kondisi ekonomi akibat Great Depression dapat mengancam stabilitas kolonial sebab ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "semua rakyat memperoleh pekerjaan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "pemerintah kolonial bebas dari beban",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "krisis komoditas menekan pendapatan dan meningkatkan masalah sosial",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "harga komoditas selalu naik",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "koloni tidak terhubung dengan ekonomi dunia",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "c-q25",
+          "number": 25,
+          "topic": "Bab 3 · Pergerakan Nasional",
+          "type": "pg",
+          "stem": "Berdasarkan materi sejarah, kapitulasi Kalijati terjadi di wilayah Subang, Jawa Barat, pada 8 Maret 1942. Pihak Belanda menyerah kepada ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Inggris",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "Spanyol",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Portugis",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Jepang",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TO",
+      "name": "TRY OUT ASAS",
+      "questions": [
+        {
+          "id": "to-q1",
+          "number": 1,
+          "topic": "Bab 1 · Penjelajahan Samudra",
+          "type": "pg",
+          "stem": "Jatuhnya Konstantinopel ke tangan Turki Usmani pada 1453 mendorong bangsa Eropa untuk ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "menghentikan perdagangan lintas benua",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "mencari jalur laut alternatif menuju sumber rempah di Asia",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "menguasai seluruh kerajaan Asia melalui jalur darat",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "memindahkan pusat perdagangan ke Amerika",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "menghindari penggunaan kapal dalam perdagangan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q2",
+          "number": 2,
+          "topic": "Bab 1 · Motivasi 3G",
+          "type": "pg",
+          "stem": "Semangat 3G dalam penjelajahan samudra merujuk pada ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Gold, Growth, Government",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "Glory, Geography, Gold",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Gospel, Government, Glory",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Gold, Glory, Gospel",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "Geography, Gospel, Growth",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q3",
+          "number": 3,
+          "topic": "Bab 1 · Motivasi 3G",
+          "type": "pg",
+          "stem": "Tujuan Gold yang mendorong ekspedisi bangsa Eropa adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "mendapatkan kekayaan dan komoditas bernilai",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "memperluas pengaruh gereja saja",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "membangun pemerintahan demokratis di Asia",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "menghapus perdagangan rempah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "mengembangkan pendidikan lokal",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q4",
+          "number": 4,
+          "topic": "Bab 1 · Tokoh penjelajahan",
+          "type": "pg",
+          "stem": "Pelaut Portugis yang berhasil mencapai India melalui Tanjung Harapan pada 1498 adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Bartolomeu Dias",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "Alfonso de Albuquerque",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Vasco da Gama",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "Ferdinand Magellan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Sebastian del Cano",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q5",
+          "number": 5,
+          "topic": "Bab 1 · Kedatangan Belanda",
+          "type": "pg",
+          "stem": "Ekspedisi Belanda pertama yang tiba di Banten pada 1596 dipimpin oleh ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Pieter Both",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "Cornelis de Houtman",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "Jan Pieterszoon Coen",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Jacob van Neck",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Thomas Stamford Raffles",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q6",
+          "number": 6,
+          "topic": "Bab 1 · Portugis dan Spanyol",
+          "type": "pg",
+          "stem": "Perjanjian Saragosa (1529) disepakati terutama untuk ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "mengakhiri konflik wilayah klaim Portugis dan Spanyol di kawasan timur",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "membentuk VOC sebagai kongsi dagang",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "membagi Pulau Jawa menjadi keresidenan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "menghapus perdagangan rempah di Maluku",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "menetapkan kemerdekaan kerajaan Maluku",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q7",
+          "number": 7,
+          "topic": "Bab 1 · Saudagar dan penguasa lokal",
+          "type": "pg",
+          "stem": "Sebelum dominasi bangsa Barat, saudagar Nusantara berperan dalam perdagangan rempah sebagai ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "penutup jalur perdagangan antar pulau",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "penghubung pelabuhan, produsen, dan jaringan perdagangan internasional",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "pihak yang hanya menerima barang dari Eropa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "penguasa tunggal seluruh perdagangan Asia",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "penghambat perdagangan antarpulau",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q8",
+          "number": 8,
+          "topic": "Bab 1 · Hak Oktroi VOC",
+          "type": "pg",
+          "stem": "Hak Oktroi VOC memungkinkan kongsi dagang tersebut ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "mengatur pendidikan seluruh penduduk",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "membentuk organisasi pemuda",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "menghapus pajak kerajaan lokal",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "menjalankan kewenangan seperti mencetak uang, membuat perjanjian, dan memiliki pasukan",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "membatasi diri pada perdagangan tanpa kekuatan politik",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q9",
+          "number": 9,
+          "topic": "Bab 1 · Monopoli VOC",
+          "type": "pg",
+          "stem": "Pelayaran Hongi yang dilakukan VOC di Maluku bertujuan terutama untuk ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "mendorong perdagangan bebas dengan semua pedagang",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "mengawasi monopoli rempah dan menindak perdagangan yang melanggar ketentuan VOC",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "memindahkan petani ke Jawa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "meningkatkan produksi pangan rakyat",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "menghapus kewajiban penyerahan rempah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q10",
+          "number": 10,
+          "topic": "Bab 1 · Ekstirpasi",
+          "type": "pg",
+          "stem": "Ekstirpasi VOC berupa penebangan atau pemusnahan tanaman rempah berlebih berdampak pada ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "meningkatnya kebebasan petani menentukan harga",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "meluasnya lahan pangan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "terbatasnya produksi dan mata pencaharian masyarakat penghasil rempah",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "hilangnya seluruh pajak kolonial",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "berakhirnya monopoli VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q11",
+          "number": 11,
+          "topic": "Bab 1 · Birokrasi Daendels",
+          "type": "pg",
+          "stem": "Salah satu kebijakan Daendels dalam reformasi birokrasi adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "mengembalikan VOC sebagai penguasa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "menjadikan bupati sepenuhnya bebas dari pemerintah pusat",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "menghapus seluruh jabatan pemerintahan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "memperkuat kontrol pemerintah kolonial dan mengubah kedudukan pejabat lokal",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "menyerahkan pengadilan kepada kerajaan lokal",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q12",
+          "number": 12,
+          "topic": "Bab 1 · Sistem Sewa Tanah",
+          "type": "pg",
+          "stem": "Landrent System pada masa Raffles didasarkan pada gagasan bahwa ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "tanah dianggap milik pemerintah kolonial dan petani membayar sewa/pajak atas penggarapannya",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "semua tanah diberikan gratis kepada petani",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "VOC berhak menentukan hasil panen",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "petani diwajibkan menanam kopi saja",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "pajak tanah dihapuskan sepenuhnya",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q13",
+          "number": 13,
+          "topic": "Bab 1 · Peninggalan Raffles",
+          "type": "pg",
+          "stem": "Sumbangan Raffles terhadap pengetahuan tentang Jawa antara lain ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "mendirikan VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "menulis laporan tentang Perang Padri",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "membentuk Sarekat Islam",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "menghapus semua museum",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "menulis History of Java dan mendukung kajian sejarah serta kebudayaan",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            }
+          ]
+        },
+        {
+          "id": "to-q14",
+          "number": 14,
+          "topic": "Bab 2 · Perlawanan Mataram",
+          "type": "pg",
+          "stem": "Sultan Agung menyerang Batavia karena VOC ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "mendukung perluasan pengaruh Mataram dan mengancam perdagangan serta kedaulatan wilayah",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "mengangkat Sultan Agung menjadi gubernur",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "menghapus pelabuhan Mataram",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "meminta Mataram menyerang Portugis",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "membantu Mataram menguasai Eropa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q15",
+          "number": 15,
+          "topic": "Bab 2 · Perlawanan Mataram",
+          "type": "pg",
+          "stem": "Kegagalan serangan Mataram ke Batavia antara lain disebabkan oleh ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "pasukan Mataram tidak memiliki pemimpin",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "VOC meninggalkan Batavia",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "jarak dan logistik, penyakit, serta penguasaan VOC atas jalur laut",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "Mataram tidak memiliki prajurit",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "serangan dilakukan setelah VOC bubar",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q16",
+          "number": 16,
+          "topic": "Bab 2 · Perlawanan Banten",
+          "type": "pg",
+          "stem": "Sultan Ageng Tirtayasa melawan VOC terutama untuk ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "menjaga kedaulatan Banten dan menentang monopoli serta campur tangan VOC",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "membantu VOC menguasai Maluku",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "menghapus perdagangan internasional",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "menyerahkan pelabuhan kepada Inggris",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "mendukung monopoli VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q17",
+          "number": 17,
+          "topic": "Bab 2 · Gowa-Tallo",
+          "type": "pg",
+          "stem": "VOC berusaha menguasai Makassar karena kota itu ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "tidak memiliki pelabuhan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "merupakan pelabuhan strategis dan pusat perdagangan yang ramai serta relatif terbuka",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "hanya menghasilkan beras untuk VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "telah menjadi pusat VOC sejak awal",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "tidak memiliki hubungan dengan jalur rempah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q18",
+          "number": 18,
+          "topic": "Bab 2 · Perjanjian Bongaya",
+          "type": "pg",
+          "stem": "Perjanjian Bongaya (1667) merugikan Gowa-Tallo karena ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "menghapus semua kewajiban kepada VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "memperkuat kebebasan dagang Makassar",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "memaksa Makassar menerima pembatasan perdagangan dan dominasi VOC",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "memberikan wilayah Batavia kepada Gowa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "mengakhiri seluruh pengaruh Belanda di Sulawesi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q19",
+          "number": 19,
+          "topic": "Bab 2 · Perlawanan Maluku",
+          "type": "pg",
+          "stem": "Salah satu latar ekonomi perlawanan Pattimura tahun 1817 adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "penolakan masyarakat terhadap monopoli, penyerahan wajib, dan kebijakan yang menekan kehidupan rakyat",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "keinginan menguasai Jawa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "penghapusan pelabuhan Ambon",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "dukungan rakyat terhadap pajak baru",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "persaingan antarmisi pendidikan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q20",
+          "number": 20,
+          "topic": "Bab 2 · Perang Padri",
+          "type": "pg",
+          "stem": "Kaum Padri dan Kaum Adat kemudian bersatu melawan Belanda karena ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Belanda mendukung semua reformasi Padri",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "konflik mereka sudah hilang sebelum kolonial datang",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Belanda meminta keduanya menguasai Jawa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "intervensi dan ancaman kolonial menjadi kepentingan bersama yang mendorong persatuan",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "keduanya membentuk VOC baru",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q21",
+          "number": 21,
+          "topic": "Bab 2 · Perang Padri",
+          "type": "pg",
+          "stem": "Perjanjian Masang pada masa Perang Padri merupakan ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "perjanjian kemerdekaan Sumatra",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "upaya gencatan senjata sementara antara pihak Padri dan Belanda",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "akhir permanen perang di Nusantara",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "perjanjian perdagangan dengan Portugis",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "perjanjian penghapusan pajak tanah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q22",
+          "number": 22,
+          "topic": "Bab 2 · Perang Diponegoro",
+          "type": "pg",
+          "stem": "Benteng Stelsel yang diterapkan Belanda dalam Perang Diponegoro bertujuan ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "menghubungkan semua kerajaan Jawa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "memperluas wilayah pertanian",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "memutus pergerakan dan logistik pasukan Diponegoro melalui jaringan benteng",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "memindahkan Diponegoro ke Batavia tanpa pertempuran",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "melindungi jalur perdagangan rakyat",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q23",
+          "number": 23,
+          "topic": "Bab 2 · Perang Diponegoro",
+          "type": "pg",
+          "stem": "Pemicu langsung Perang Diponegoro berkaitan dengan ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "pembangunan jalan yang melewati tanah dan makam leluhur di sekitar Tegalrejo serta ketegangan campur tangan Belanda",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "penyerangan Portugis di Malaka",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "penolakan Diponegoro menjadi bupati",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "pembubaran VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Perjanjian Bongaya",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q24",
+          "number": 24,
+          "topic": "Bab 2 · Perang Bali",
+          "type": "pg",
+          "stem": "Hak Tawan Karang dalam tradisi kerajaan Bali berarti ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "hak mengatur pajak tanah sawah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "hak mengangkat pejabat kolonial",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "hak membangun benteng di Jawa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "hak menahan atau mengambil kapal karam beserta muatannya yang terdampar di wilayah kerajaan",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "hak monopoli rempah VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q25",
+          "number": 25,
+          "topic": "Bab 2 · Perang Bali",
+          "type": "pg",
+          "stem": "Belanda menentang Hak Tawan Karang di Bali terutama karena ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "ingin menghapus pelayaran",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "hak tersebut dianggap mengganggu kepentingan pelayaran, perdagangan, dan kontrol kolonial",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "Bali tidak memiliki pelabuhan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "kerajaan Bali meminta penghapusan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "VOC telah bubar",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q26",
+          "number": 26,
+          "topic": "Bab 2 · Perang Banjar",
+          "type": "pg",
+          "stem": "Pangeran Antasari dikenal dalam Perang Banjar karena ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "memimpin perlawanan terhadap campur tangan kolonial dan memperjuangkan kekuasaan Banjar",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "mendirikan Budi Utomo",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "menandatangani Perjanjian Bongaya",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "memimpin ekspedisi Portugis",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "membentuk VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q27",
+          "number": 27,
+          "topic": "Bab 2 · Politik Etis",
+          "type": "pg",
+          "stem": "Gagasan Politik Etis terkait Eereschuld (utang kehormatan) dikemukakan oleh ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Multatuli",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "C.Th. van Deventer",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "Sultan Agung",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Daendels",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Pieter Both",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q28",
+          "number": 28,
+          "topic": "Bab 2 · Kesehatan kolonial",
+          "type": "pg",
+          "stem": "Kebijakan kesehatan kolonial untuk menghadapi wabah antara lain ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "menutup semua rumah sakit",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "melarang penelitian kesehatan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "menghapus sanitasi kota",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "kampanye vaksinasi, perbaikan sanitasi, dan layanan kesehatan meski jangkauannya terbatas",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "menghentikan pengobatan penyakit menular",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q29",
+          "number": 29,
+          "topic": "Bab 2 · Eksploitasi kolonial",
+          "type": "pg",
+          "stem": "Perbedaan pelaku eksploitasi ekonomi pada masa VOC, Tanam Paksa, dan Politik Liberal adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "VOC menguasai melalui kongsi dan monopoli; Tanam Paksa melalui negara kolonial; Politik Liberal memberi ruang lebih besar pada perusahaan swasta",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "ketiganya hanya dilakukan petani",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "VOC dan Politik Liberal tidak melibatkan kolonial",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Tanam Paksa dijalankan perusahaan swasta tanpa pemerintah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "semuanya menghapus eksploitasi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q30",
+          "number": 30,
+          "topic": "Bab 3 · Faktor pergerakan nasional",
+          "type": "pg",
+          "stem": "Faktor eksternal yang mendorong pergerakan nasional Indonesia adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "penurunan jumlah sekolah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "kemenangan Jepang atas Rusia dan berkembangnya gerakan nasional di Asia",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "perpecahan organisasi lokal",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "penghapusan pers",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "kembalinya VOC",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q31",
+          "number": 31,
+          "topic": "Bab 3 · Nasionalisme India",
+          "type": "pg",
+          "stem": "Gerakan Gandhi yang menolak kekerasan dan menekankan perlawanan moral dikenal dengan ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Swadeshi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "Hartal",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Satyagraha",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "San Min Chu I",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Apartheid",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q32",
+          "number": 32,
+          "topic": "Bab 3 · Nasionalisme Tiongkok",
+          "type": "pg",
+          "stem": "Tokoh pencetus ajaran San Min Chu I (Tiga Prinsip Rakyat) adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mahatma Gandhi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "Mustafa Kemal",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "Gamal Abdul Nasser",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Sun Yat-sen",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "Rabindranath Tagore",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q33",
+          "number": 33,
+          "topic": "Bab 3 · Strategi perjuangan",
+          "type": "pg",
+          "stem": "Perubahan perjuangan setelah 1908 terutama ditandai oleh ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "pergeseran ke organisasi modern, pendidikan, pers, dan gerakan yang lebih terstruktur",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "hilangnya semua perlawanan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "perjuangan hanya melalui perang lokal",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "ketergantungan pada kerajaan asing",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "berakhirnya nasionalisme",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q34",
+          "number": 34,
+          "topic": "Bab 3 · Organisasi pergerakan",
+          "type": "pg",
+          "stem": "Perbedaan orientasi awal Budi Utomo dan Sarekat Islam yang tepat adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Budi Utomo organisasi militer, SI organisasi pendidikan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "Budi Utomo fokus politik luar negeri, SI fokus olahraga",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "keduanya organisasi kolonial",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Budi Utomo bergerak di bidang pendidikan dan budaya terutama kalangan priyayi terpelajar, SI berkembang sebagai gerakan sosial-ekonomi dengan basis lebih luas",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "SI dibentuk setelah Sumpah Pemuda",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q35",
+          "number": 35,
+          "topic": "Bab 3 · Budi Utomo",
+          "type": "pg",
+          "stem": "Tanggal berdirinya Budi Utomo diperingati sebagai Hari Kebangkitan Nasional karena ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "menandai awal tumbuhnya organisasi modern yang mendorong kesadaran kebangsaan",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "menandai proklamasi kemerdekaan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "VOC dibubarkan pada tanggal itu",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Sumpah Pemuda berlangsung saat itu",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Belanda menyerah kepada Jepang",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q36",
+          "number": 36,
+          "topic": "Bab 3 · Indische Partij",
+          "type": "pg",
+          "stem": "Tiga tokoh yang dikenal sebagai Tiga Serangkai pendiri Indische Partij adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Soekarno, Hatta, Sjahrir",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "Ki Hajar Dewantara, Douwes Dekker, dan Cipto Mangunkusumo",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "C",
+              "text": "Sutomo, Wahidin, dan Gunawan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "Hatta, Tan Malaka, dan Agus Salim",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Cipto, Kartini, dan Ahmad Dahlan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q37",
+          "number": 37,
+          "topic": "Bab 3 · Sarekat Islam",
+          "type": "pg",
+          "stem": "Salah satu faktor pesatnya dukungan terhadap Sarekat Islam adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "keanggotaan yang hanya terbatas pada pejabat",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "larangan aktivitas ekonomi",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "kemampuannya mengakomodasi kepentingan pedagang dan masyarakat luas serta identitas solidaritas",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "D",
+              "text": "dukungan penuh pemerintah kolonial",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "fokus pada budaya Eropa",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q38",
+          "number": 38,
+          "topic": "Bab 3 · Dinamika Sarekat Islam",
+          "type": "pg",
+          "stem": "Perpecahan SI Putih dan SI Merah terutama berkaitan dengan ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "perselisihan soal bahasa kongres",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "perbedaan wilayah tempat tinggal",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "masalah perdagangan rempah Portugis",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "pengaruh ideologi sosialisme/komunisme dan perbedaan arah organisasi",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "E",
+              "text": "persaingan dalam olahraga",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q39",
+          "number": 39,
+          "topic": "Bab 3 · Organisasi keagamaan",
+          "type": "pg",
+          "stem": "Perbedaan fokus Muhammadiyah dan Nahdlatul Ulama secara umum adalah ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "Muhammadiyah menekankan pembaruan, pendidikan dan pelayanan; NU menjaga tradisi keilmuan pesantren serta mengembangkan pendidikan dan sosial keagamaan",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            },
+            {
+              "id": "B",
+              "text": "Muhammadiyah organisasi dagang, NU organisasi militer",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "NU didirikan untuk monopoli rempah",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "keduanya tidak bergerak di pendidikan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "Muhammadiyah dan NU merupakan organisasi kolonial",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            }
+          ]
+        },
+        {
+          "id": "to-q40",
+          "number": 40,
+          "topic": "Bab 3 · Gerakan pemuda",
+          "type": "pg",
+          "stem": "Gerakan pemuda pada 1915–1925 cenderung berorganisasi berdasarkan daerah, sedangkan 1926–1928 semakin ...",
+          "options": [
+            {
+              "id": "A",
+              "text": "terpisah dari pendidikan",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "B",
+              "text": "berorientasi pada kepentingan kolonial",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "C",
+              "text": "menghindari kongres",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "D",
+              "text": "menolak penggunaan bahasa Indonesia",
+              "correct": false,
+              "feedback": "Tinjau kembali materi dan hubungan sebab-akibat pada topik ini."
+            },
+            {
+              "id": "E",
+              "text": "menyatukan orientasi menuju identitas kebangsaan Indonesia",
+              "correct": true,
+              "feedback": "Jawaban tepat."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
